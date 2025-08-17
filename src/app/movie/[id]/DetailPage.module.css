@@ -1,0 +1,115 @@
+/* app/movie/[id]/DetailPage.module.css */
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: background-color 0.2s;
+}
+
+.backButton:hover {
+  background-color: #475569;
+}
+
+.detailLayout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .detailLayout {
+    grid-template-columns: 300px 1fr;
+    gap: 3rem;
+  }
+}
+
+.poster {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.info h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.metaInfo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  color: #cbd5e1;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.genreTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.genreTag {
+  background-color: var(--card-bg);
+  padding: 0.3rem 0.8rem;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.plot {
+  margin: 1.5rem 0;
+  line-height: 1.7;
+}
+
+.plot h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.extraDetails {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+.extraDetails h3 {
+  margin-bottom: 1rem;
+}
+
+.extraDetails ul {
+  list-style: none;
+}
+
+.extraDetails li {
+  margin-bottom: 0.5rem;
+}
+
+.extraDetails strong {
+  color: #94a3b8;
+  min-width: 100px;
+  display: inline-block;
+}
+
+.statusMessage {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 4rem;
+}
